@@ -1,0 +1,133 @@
+
+.logo{
+    position: relative;
+    height:155px;
+    width:120px;
+    z-index: 1;
+    justify-content: center;
+    left: 110px;
+    top: 5px;
+
+    
+}
+
+.text-area{
+    position: absolute;
+    /* bottom: 5px; */
+    height:180px;
+    width: 100%;
+    background-color:rgb(8, 8, 74);
+    align-items: center;
+   top:-21px;
+    color: white;
+    text-align: center;
+}
+.leftcontainerwithimg{
+    position: absolute;
+    bottom: 5px;
+    height: 350px;
+    width: 32%;
+    background-color: #D2E0FB;
+    border-radius: 15px;
+    margin-left: 55px;
+    top: 235px;
+
+}
+ .client{
+    position: absolute;
+    bottom: 171px;
+    left: -22px;
+    height: 205px;
+    width: 155px;
+    border-radius: 20px;
+
+}
+.parag{
+    text-align: justify;
+    position: absolute;
+    right:50px;
+} 
+
+.Rightcontainer{
+    position: absolute;
+    left: 608px;
+    bottom: 5px;
+    height: 450px;
+    width: 50%;
+    background-color: #142649;
+    border-radius: 15px;
+}
+.midcontainer{
+    position: absolute;
+    top: 56px;
+    left: 10px;
+    height: 350px;
+    width: 552px;
+    background-color: #fff;
+    border-radius: 15px;
+    margin-left: 55px;
+}
+    .midcontainer{
+        justify-content: center;
+        text-align: center;
+        height: 300px;
+    }
+    
+.otp{
+    background-color: #142649;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 23px;
+    margin: 15px
+    
+}
+.twobtn{
+    padding: 15px 28px;
+    background-color: #fff;
+    /* border-radius: 23px; */
+    color: #434752;
+    font-weight: 300;
+    font-size: large;
+    border: none;
+  }
+  .twobtn:hover{
+    color: #294070;
+    border: 0px 1px 0px 0px solid grey;
+  }
+  .paraa{
+    font-size: smaller;
+    position: absolute;
+    bottom: 189px;
+    left: 145px;
+  
+  }
+strong{
+
+   font-size:24px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 15px;
+}
+.input{
+    
+    width: 230px;
+    padding: 15px;
+    border: 1 px solid black;
+    /* background-color: #294070; */
+    border-radius: 12px;
+}
+
+.footer{
+    position: absolute;
+    bottom: -234px;
+    background-color: #142649;
+    height: 200px;
+    display: flex;
+    width: 100%;
+    font-size: larger;
+    color: white;
+}
+.footer fc{
+    font-weight: 500;
+    padding: 15px;
+ margin-left: 160px;
+}
